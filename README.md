@@ -4,6 +4,8 @@ A self-hosted replacement backend (`meta v0.8`) and Smali/APK patcher for the di
 
 Tested on **Android 15 (API 35)** with `shazamio` over-the-air audio recognition.
 
+NOTE: Added compatibility with versions 3.60.66, 3.81.24, 4.0.A.10.0, 4.3.B.2.4. To enable it, copy and replace the .py files from /oldversionssupport to main directory (replace trackid_server.py and patch_trackid_apk.py). All versions work and recognize properly, but 3.81.24 doesn't display cover art of currently scanned track.
+
 ## Disclaimer
 
 The server code was created using AI (Gemini Hydrogen).
@@ -143,4 +145,4 @@ Install the patched APK on your Android device (make sure your phone and server 
 - Playing sample audio tracks
 - Spotify login
 - "Archive" option in app menu
-
+- "Live" map in 4.6.x shows wrong locations.
