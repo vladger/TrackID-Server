@@ -1,0 +1,1 @@
+python patch_trackid_apk.py extracted_folder --url http://192.168.0.71:8743/meta/v0.8/ --bypass-ssl-pinning --allow-cleartext

@@ -1,0 +1,1 @@
+apktool d trackid.apk -o extracted_folder

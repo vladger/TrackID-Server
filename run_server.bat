@@ -1,0 +1,1 @@
+python trackid_server.py --host 0.0.0.0 --port 8743 --base-url http://192.168.0.71:8743/meta/v0.8/ --acoustid-key APIKEYHERE --recognizer shazamio --save-audio-dir clips

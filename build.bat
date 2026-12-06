@@ -1,0 +1,1 @@
+apktool b extracted_folder -o new_app.apk
